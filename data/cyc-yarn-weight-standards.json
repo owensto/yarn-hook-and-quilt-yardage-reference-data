@@ -1,0 +1,74 @@
+[
+  {
+    "cyc_number": "0",
+    "category_name": "Lace",
+    "wraps_per_inch": "30+",
+    "knit_gauge_4in_sts": "33-40",
+    "knit_needle_mm": "1.5-2.25",
+    "crochet_gauge_4in_sc": "32-42",
+    "crochet_hook_mm": "1.5-2.25"
+  },
+  {
+    "cyc_number": "1",
+    "category_name": "Super Fine (Fingering/Sock)",
+    "wraps_per_inch": "14-30",
+    "knit_gauge_4in_sts": "27-32",
+    "knit_needle_mm": "2.25-3.25",
+    "crochet_gauge_4in_sc": "21-32",
+    "crochet_hook_mm": "2.25-3.5"
+  },
+  {
+    "cyc_number": "2",
+    "category_name": "Fine (Sport/Baby)",
+    "wraps_per_inch": "12-18",
+    "knit_gauge_4in_sts": "23-26",
+    "knit_needle_mm": "3.25-3.75",
+    "crochet_gauge_4in_sc": "16-20",
+    "crochet_hook_mm": "3.5-4.5"
+  },
+  {
+    "cyc_number": "3",
+    "category_name": "Light (DK/Light Worsted)",
+    "wraps_per_inch": "11-15",
+    "knit_gauge_4in_sts": "21-24",
+    "knit_needle_mm": "3.75-4.5",
+    "crochet_gauge_4in_sc": "12-17",
+    "crochet_hook_mm": "4.5-5.5"
+  },
+  {
+    "cyc_number": "4",
+    "category_name": "Medium (Worsted/Aran)",
+    "wraps_per_inch": "9-12",
+    "knit_gauge_4in_sts": "16-20",
+    "knit_needle_mm": "4.5-5.5",
+    "crochet_gauge_4in_sc": "11-14",
+    "crochet_hook_mm": "5.5-6.5"
+  },
+  {
+    "cyc_number": "5",
+    "category_name": "Bulky (Chunky)",
+    "wraps_per_inch": "6-9",
+    "knit_gauge_4in_sts": "12-15",
+    "knit_needle_mm": "5.5-8.0",
+    "crochet_gauge_4in_sc": "8-11",
+    "crochet_hook_mm": "6.5-9.0"
+  },
+  {
+    "cyc_number": "6",
+    "category_name": "Super Bulky",
+    "wraps_per_inch": "5-6",
+    "knit_gauge_4in_sts": "7-11",
+    "knit_needle_mm": "8.0-12.75",
+    "crochet_gauge_4in_sc": "7-9",
+    "crochet_hook_mm": "9.0-15.0"
+  },
+  {
+    "cyc_number": "7",
+    "category_name": "Jumbo",
+    "wraps_per_inch": "1-4",
+    "knit_gauge_4in_sts": "6 or fewer",
+    "knit_needle_mm": "12.75+",
+    "crochet_gauge_4in_sc": "6 or fewer",
+    "crochet_hook_mm": "15.0+"
+  }
+]

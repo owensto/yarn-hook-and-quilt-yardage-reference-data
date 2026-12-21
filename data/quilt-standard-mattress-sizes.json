@@ -1,0 +1,58 @@
+[
+  {
+    "size_name": "Crib_Baby",
+    "finished_width_in": "36",
+    "finished_length_in": "52",
+    "recommended_batting_w_in": "44",
+    "recommended_batting_l_in": "60",
+    "binding_perimeter_in": "186"
+  },
+  {
+    "size_name": "Throw_Lap",
+    "finished_width_in": "50",
+    "finished_length_in": "65",
+    "recommended_batting_w_in": "58",
+    "recommended_batting_l_in": "73",
+    "binding_perimeter_in": "240"
+  },
+  {
+    "size_name": "Twin",
+    "finished_width_in": "68",
+    "finished_length_in": "86",
+    "recommended_batting_w_in": "76",
+    "recommended_batting_l_in": "94",
+    "binding_perimeter_in": "318"
+  },
+  {
+    "size_name": "Full_Double",
+    "finished_width_in": "84",
+    "finished_length_in": "86",
+    "recommended_batting_w_in": "92",
+    "recommended_batting_l_in": "94",
+    "binding_perimeter_in": "350"
+  },
+  {
+    "size_name": "Queen",
+    "finished_width_in": "90",
+    "finished_length_in": "98",
+    "recommended_batting_w_in": "98",
+    "recommended_batting_l_in": "106",
+    "binding_perimeter_in": "386"
+  },
+  {
+    "size_name": "King",
+    "finished_width_in": "108",
+    "finished_length_in": "98",
+    "recommended_batting_w_in": "116",
+    "recommended_batting_l_in": "106",
+    "binding_perimeter_in": "422"
+  },
+  {
+    "size_name": "California_King",
+    "finished_width_in": "104",
+    "finished_length_in": "102",
+    "recommended_batting_w_in": "112",
+    "recommended_batting_l_in": "110",
+    "binding_perimeter_in": "422"
+  }
+]

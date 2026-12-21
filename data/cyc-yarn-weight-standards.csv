@@ -1,0 +1,9 @@
+cyc_number,category_name,wraps_per_inch,knit_gauge_4in_sts,knit_needle_mm,crochet_gauge_4in_sc,crochet_hook_mm
+0,Lace,30+,33-40,1.5-2.25,32-42,1.5-2.25
+1,Super Fine (Fingering/Sock),14-30,27-32,2.25-3.25,21-32,2.25-3.5
+2,Fine (Sport/Baby),12-18,23-26,3.25-3.75,16-20,3.5-4.5
+3,Light (DK/Light Worsted),11-15,21-24,3.75-4.5,12-17,4.5-5.5
+4,Medium (Worsted/Aran),9-12,16-20,4.5-5.5,11-14,5.5-6.5
+5,Bulky (Chunky),6-9,12-15,5.5-8.0,8-11,6.5-9.0
+6,Super Bulky,5-6,7-11,8.0-12.75,7-9,9.0-15.0
+7,Jumbo,1-4,6 or fewer,12.75+,6 or fewer,15.0+
