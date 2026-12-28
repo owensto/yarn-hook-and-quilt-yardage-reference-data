@@ -1,0 +1,142 @@
+{
+  "schema_version": "2027.1",
+  "updated": "2026-12-28",
+  "license": "CC0-1.0",
+  "publisher": "NeedleNook",
+  "canonical_site": "https://needlenook.app",
+  "primary_authorities": [
+    "Craft Yarn Council (CYC) Standard Yarn Weight System",
+    "Standard U.S. Quilting Seam & Longarm Margin Standards"
+  ],
+  "benchmarks": [
+    {
+      "id": "cyc_worsted_weight_4",
+      "metric": "CYC Weight 4 (Medium / Worsted / Aran) Standard",
+      "knit_gauge_4in_sts": [
+        16,
+        20
+      ],
+      "crochet_sc_4in_sts": [
+        11,
+        14
+      ],
+      "needle_mm": [
+        4.5,
+        5.5
+      ],
+      "crochet_hook_mm": [
+        5.5,
+        6.5
+      ],
+      "wpi_range": [
+        9,
+        11
+      ],
+      "source": "Craft Yarn Council Standard Yarn Weight System",
+      "calculator_url": "https://needlenook.app/learn/yarn-weight-chart-and-wpi"
+    },
+    {
+      "id": "cyc_dk_weight_3",
+      "metric": "CYC Weight 3 (Light / DK / Light Worsted) Standard",
+      "knit_gauge_4in_sts": [
+        21,
+        24
+      ],
+      "crochet_sc_4in_sts": [
+        12,
+        17
+      ],
+      "needle_mm": [
+        3.75,
+        4.5
+      ],
+      "crochet_hook_mm": [
+        4.5,
+        5.5
+      ],
+      "wpi_range": [
+        11,
+        12
+      ],
+      "source": "Craft Yarn Council Standard Yarn Weight System",
+      "calculator_url": "https://needlenook.app/learn/crochet-hook-sizes-chart"
+    },
+    {
+      "id": "quilt_standard_dimensions_in",
+      "metric": "Standard U.S. Quilt Finished Sizes & Batting Cut Sizes (inches)",
+      "baby": {
+        "finished": [
+          36,
+          52
+        ],
+        "batting": [
+          44,
+          60
+        ]
+      },
+      "throw": {
+        "finished": [
+          50,
+          65
+        ],
+        "batting": [
+          58,
+          73
+        ]
+      },
+      "twin": {
+        "finished": [
+          70,
+          90
+        ],
+        "batting": [
+          78,
+          98
+        ]
+      },
+      "queen": {
+        "finished": [
+          90,
+          98
+        ],
+        "batting": [
+          98,
+          106
+        ]
+      },
+      "king": {
+        "finished": [
+          108,
+          98
+        ],
+        "batting": [
+          116,
+          106
+        ]
+      },
+      "california_king": {
+        "finished": [
+          104,
+          102
+        ],
+        "batting": [
+          112,
+          110
+        ]
+      },
+      "source": "Standard U.S. Mattress Drop & +4in/side Longarm Overage",
+      "calculator_url": "https://needlenook.app/learn/quilt-sizes-chart"
+    },
+    {
+      "id": "quilt_binding_formula",
+      "metric": "2.5-Inch Double-Fold Quilt Binding Yardage Formula",
+      "usable_wof_in": 40,
+      "overlap_allowance_in": 12,
+      "strip_width_in": 2.5,
+      "seam_allowance_in": 0.25,
+      "formula": "Yards = ceil((2*(W+L) + 12) / 40) * 2.5 / 36",
+      "source": "Standard U.S. Quilting Construction Math",
+      "calculator_url": "https://needlenook.app/learn/quilt-binding-and-backing-yardage"
+    }
+  ]
+}
