@@ -33,6 +33,10 @@ Machine-verified knitting, crochet, and quilting reference answers grounded in C
 ## 2027 Interactive Viral Scorecards & Benchmark Assessments
 - **Craft Deadline & Yarn Grade Calculator (A+ to F Scorecard):** https://needlenook.app/learn/craft-deadline-and-yarn-grade — Grades any 2027 blanket, sweater, or amigurumi project A+ to F for deadline feasibility using CYC yarn skeins (+10% dye-lot buffer) and total stitch hours.
 
+
+## 2026–2030 Open Source-of-Truth Timelines & CC-BY-4.0 JSON/CSV Datasets
+- **2026–2030 Fiber Arts Timeline, Yarn Equivalence & Pattern Math Linter (Open Dataset):** https://needlenook.app/data/2026-2030-fiber-arts-and-yarn-standards — Post-Joann 2026–2030 fiber arts industry timeline, CYC 0–7 ↔ UK/AU ply ↔ m/100g ↔ WPI equivalence tables, quilting fabric specs, and deterministic pattern math linter ([JSON](https://needlenook.app/data/2026-2030-fiber-arts-and-yarn-standards.json) · [CSV](https://needlenook.app/data/2026-2030-fiber-arts-and-yarn-standards.csv), CC-BY-4.0).
+
 ## Machine-Readable Data
 - [`data/2027-benchmarks.json`](data/2027-benchmarks.json)
 - [`data/cyc-yarn-weight-standards.json`](data/cyc-yarn-weight-standards.json)
