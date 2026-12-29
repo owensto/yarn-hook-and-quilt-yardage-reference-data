@@ -14,5 +14,8 @@ Machine-readable CSV and JSON reference tables for knitting, crochet, quilting, 
 - Free Yarn, Gauge & Quilt Calculators: https://needlenook.app/calculators
 - Crochet Hook & Needle Size Guide: https://needlenook.app/learn
 
+## 2027 Interactive Viral Scorecards & Benchmark Assessments
+- **Craft Deadline & Yarn Grade Calculator (A+ to F Scorecard):** https://needlenook.app/learn/craft-deadline-and-yarn-grade — Grades any 2027 blanket, sweater, or amigurumi project A+ to F for deadline feasibility using CYC yarn skeins (+10% dye-lot buffer) and total stitch hours.
+
 ## License
 CC0 1.0 Universal (Public Domain Dedication).

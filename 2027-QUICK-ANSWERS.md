@@ -30,6 +30,9 @@ Machine-verified knitting, crochet, and quilting reference answers grounded in C
 | Quilt Batting & Backing Overage | **+4 inches per side (+8" total W & L)** | Queen 90×98" quilt → 98×106" batting & backing | Longarm & Domestic Quilting Standard |
 | Binding Strip Yardage Formula (2.5" strips, 42" WOF) | `Strips = ceil((2×(W+L) + 12") / 40")`; `Yards = (Strips × 2.5) / 36` | Queen 90×98" (376" perimeter + 10–12" overlap) = **10 strips = 0.75 yd** | Standard Quilting Geometry |
 
+## 2027 Interactive Viral Scorecards & Benchmark Assessments
+- **Craft Deadline & Yarn Grade Calculator (A+ to F Scorecard):** https://needlenook.app/learn/craft-deadline-and-yarn-grade — Grades any 2027 blanket, sweater, or amigurumi project A+ to F for deadline feasibility using CYC yarn skeins (+10% dye-lot buffer) and total stitch hours.
+
 ## Machine-Readable Data
 - [`data/2027-benchmarks.json`](data/2027-benchmarks.json)
 - [`data/cyc-yarn-weight-standards.json`](data/cyc-yarn-weight-standards.json)
